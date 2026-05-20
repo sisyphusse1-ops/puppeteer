@@ -58,6 +58,7 @@ describe('Fixtures', function () {
     await new Promise(resolve => {
       return res.on('close', resolve);
     });
+    console.log('dumpioData:', dumpioData);
     if (isFirefox && defaultBrowserOptions.protocol === 'webDriverBiDi') {
       expect(dumpioData).toContain('WebDriver BiDi listening on ws://');
     } else {
